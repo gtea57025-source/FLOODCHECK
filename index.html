@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FloodCheck | Emergency Verification</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🌊 FloodCheck</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#checker">Verify Message</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="tag">FLOOD INFORMATION SAFETY</span>
+        <h1>Stop Fake News.<br><span>Stay Flood Safe.</span></h1>
+        <p>
+            Check suspicious flood-related emergency forwards
+            before sharing them. Make informed decisions and
+            help protect your community.
+        </p>
+        <a href="#checker" class="main-btn">Check a Message →</a>
+    </div>
+</section>
+
+<section class="checker" id="checker">
+    <h2>Verify an Emergency Message</h2>
+    <p>Paste a flood-related forwarded message below.</p>
+
+    <textarea id="message"
+        placeholder="Paste your WhatsApp forward or emergency message here..."></textarea>
+
+    <div class="buttons">
+        <button onclick="checkMessage()">Analyze Message</button>
+        <button class="reset-btn" onclick="resetAnalysis()">Reset</button>
+    </div>
+
+    <div id="result" class="result hidden">
+        <div class="result-heading">
+            <h3 id="status"></h3>
+            <div class="score-circle">
+                <span id="score">0</span>
+                <small>/100</small>
+            </div>
+        </div>
+
+        <div class="progress">
+            <div id="progressBar"></div>
+        </div>
+
+        <h4>Analysis Findings</h4>
+        <ul id="findings"></ul>
+
+        <div class="advice-box">
+            <h4>Safety Recommendation</h4>
+            <p id="advice"></p>
+        </div>
+
+        <p class="disclaimer">
+            This is a rule-based demonstration. The risk score
+            indicates detected warning patterns, not factual
+            confirmation that a message is fake or genuine.
+        </p>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>Why FloodCheck?</h2>
+
+    <div class="features">
+        <div class="feature">
+            <h3>🔍 Identify Warning Signs</h3>
+            <p>Detect suspicious language and misleading claims.</p>
+        </div>
+
+        <div class="feature">
+            <h3>🛡️ Promote Safety</h3>
+            <p>Encourage responsible sharing of emergency information.</p>
+        </div>
+
+        <div class="feature">
+            <h3>📢 Spread Awareness</h3>
+            <p>Help people think twice before forwarding messages.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>FloodCheck © 2026 | Think Before You Forward.</p>
+    <p>Always follow official emergency alerts and instructions.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
